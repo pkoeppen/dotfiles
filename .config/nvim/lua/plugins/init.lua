@@ -110,7 +110,14 @@ return {
   -- lsp stuff
   {
     "mason-org/mason.nvim",
-    cmd = { "Mason", "MasonInstall", "MasonUpdate" },
+    lazy = false,
+    opts = {},
+  },
+
+  {
+    "WhoIsSethDaniel/mason-tool-installer.nvim",
+    lazy = false,
+    dependencies = { "mason-org/mason.nvim" },
     opts = function()
       return require "configs.mason"
     end,

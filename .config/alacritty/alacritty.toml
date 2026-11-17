@@ -6,10 +6,10 @@ startup_mode = "Fullscreen"
 
 [font]
 
-normal.family = "JetBrainsMono Nerd Font"
-bold.family = "JetBrainsMono Nerd Font"
-italic.family = "JetBrainsMono Nerd Font"
-bold_italic.family = "JetBrainsMono Nerd Font"
+normal.family = "JetBrainsMono NFM"
+bold.family = "JetBrainsMono NFM"
+italic.family = "JetBrainsMono NFM"
+bold_italic.family = "JetBrainsMono NFM"
 size = 12.5
 
 [cursor]
@@ -23,5 +23,6 @@ blink_timeout = 0
 # Send Ctrl-i as its CSI u sequence (what the kitty keyboard protocol would send)
 # so tmux/nvim can tell it apart from Tab, which is the same byte otherwise.
 bindings = [
+  { key = "Return", mods = "Shift", chars = "\u001B\r" },
   { key = "I", mods = "Control", mode = "~Vi|~Search", chars = "\u001b[105;5u" },
 ]
