@@ -1,0 +1,15 @@
+{
+  "autoSwitchModel": true,
+  "planModel": [
+    {
+      "provider": "anthropic",
+      "modelId": "claude-fable-5-1"
+    }
+  ],
+  "normalModel": [
+    {
+      "provider": "openai",
+      "modelId": "gpt-6.2-astra"
+    }
+  ]
+}

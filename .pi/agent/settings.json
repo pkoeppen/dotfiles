@@ -1,0 +1,8 @@
+{
+  "lastChangelogVersion": "1.11.0",
+  "defaultProvider": "openai",
+  "defaultModel": "gpt-6.2-astra",
+  "packages": [
+    "npm:pi-plan-mode-autoswitch@0.2.6"
+  ]
+}
